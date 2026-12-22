@@ -194,3 +194,33 @@ Graphic Era Hill University
 
 *Developed as an educational Machine Learning project to explore breast cancer classification and explainable AI.*
 :::
+:::writing{variant="document" id="82531"}
+## Project Highlights
+
+- Machine Learning-based breast cancer detection.
+- Data preprocessing and cleaning.
+- Exploratory Data Analysis (EDA).
+- Model training and evaluation.
+- Classification of breast cancer cases into benign and malignant categories.
+- Prediction using trained machine learning models.
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## Project Objective
+
+The objective of this project is to develop a machine learning-based system that analyses breast cancer diagnostic data and predicts whether a tumour is benign or malignant.
+
+## Developer
+
+**Shubhi Saxena**
+
+GitHub: [@shubhisaxena2205-afk](https://github.com/shubhisaxena2205-afk)
+:::
